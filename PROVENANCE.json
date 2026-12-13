@@ -1,0 +1,47 @@
+{
+  "extraction": "New dependency-free implementation of the stated ordinary algebra; not a copy of a complete geometric realization or Lean proof package.",
+  "upstream_inputs": [
+    {
+      "source": "as01_geometry_contract/CONTRACT.json",
+      "sha256": "e82eaea31c53a9b084d9069ca7a99af58bec4ea7bfacbe6b8e87e12497cc5f8c"
+    },
+    {
+      "source": "as01_m5_lift/PrimeCorrespondence/Coordinates.lean",
+      "sha256": "04178dfa8ad25166155a10b8e8207cc3e40dbc799ba5dd36bdea4bffe79391c5"
+    },
+    {
+      "source": "as01_m5_lift/M5/Scale.lean",
+      "sha256": "8b5022af1262c5552b9b9378faecd1131edba8021dfe88f4f41d9c34c3c26d87"
+    },
+    {
+      "source": "as01_m5_lift/M5/Mark.lean",
+      "sha256": "009bdc30450aed2d77e2873967f22fc55fbc1b4abeb664c06b504ee31904c313"
+    },
+    {
+      "source": "as01_manuscript_v0_2/AS01_MANUSCRIPT_v0.2.md",
+      "sha256": "b27c415c26063d8c1e9fde2d44e3e62b7da9fd80ae7189dae9c65379d3f022f9"
+    },
+    {
+      "source": "p05_p06_tests/AS01_P05_HIGHER_NILPOTENT_TEST.md",
+      "sha256": "735f2ab98fd68e6b9fa0e02af58625684c3db0df83ed0e9d7f0b5dfcacd39950"
+    },
+    {
+      "source": "p05_p06_tests/p05.py",
+      "sha256": "6645b940a52096447d2a439e0fef53fcb1819fbc8455438670fadc29baacaf80"
+    }
+  ],
+  "references": [
+    {
+      "name": "AS01 revised manuscript",
+      "url": "https://chatgpt.com/library?file_id=libfile_8cf4be083270819198759c3f45013e84&account_id=personal"
+    },
+    {
+      "name": "P05 regression report",
+      "url": "https://chatgpt.com/library?file_id=libfile_7bd9f367ae748191b2102862638a00e5&account_id=personal"
+    },
+    {
+      "name": "Primitive Betti and Tate report",
+      "url": "https://chatgpt.com/library?file_id=libfile_5bf6104b587c8191a87d009ab8d6d47a&account_id=personal"
+    }
+  ]
+}

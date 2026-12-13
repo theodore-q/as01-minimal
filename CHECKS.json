@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "python": "3.15.2",
+  "unit_tests": 10,
+  "normal_and_optimized_runs_passed": true,
+  "upstream_P05_unreduced_W_Z_and_K_match": true,
+  "demo_diagonal_orders": [
+    3,
+    1
+  ],
+  "demo_Tate_order": 4,
+  "scope": "Exact ordinary algebra regressions; no geometric comparison theorem is certified by this receipt.",
+  "sha256": {
+    ".gitignore": "00256b4fddd74373bd31f7726469936deee31f171515a2e0e1b2364a5c543223",
+    "PROVENANCE.json": "4d54db4dee405f23c75099ed3b670de4d53e83584dffc91d080f7cd464ddd2a5",
+    "README.md": "c244dc81eecd1278e881f54c70c51f1c2287160e2105e89c888002d755f052df",
+    "as01.py": "7c403b43f1b52a03aca15b1207657e075a0fb417fb125d3405fc989741831d1b",
+    "candidate.json": "e6b6883c85aaa5e0a2706268df66c86af6434b82efb656ff31485da0e5e5a384",
+    "test_as01.py": "200d6db317f5cfce503f407f557da1aebe49c586ae40ab848e80106658be521f"
+  }
+}

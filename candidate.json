@@ -1,0 +1,36 @@
+{
+  "name": "AS01",
+  "version": "0.1.0",
+  "description": "Executable ordinary marked correspondence data of the AS01 elliptic candidate",
+  "curve": "E: y^2 = x^3 + 1",
+  "base": "Spec Z[1/6]",
+  "point_at_infinity": "O",
+  "marked_two_torsion": "(-1,0)",
+  "proper_deRham_frame": ["omega=dx/(2y)", "eta=x*omega, with its Cech primitive at infinity"],
+  "trace_convention": "<omega,eta>=1",
+  "hodge_line": "span(omega)",
+  "good_primes": "p>=5",
+  "source_substitution": "x_p -> (x_p+p)^p-p; spectator coordinates fixed",
+  "word_convention": "target first; A1*A2*...*Am with each later occurrence at the preceding source",
+  "edge_matrices": {
+    "inert_p_mod_3_equals_2": [["0", "beta_p"], ["x_p/beta_p", "0"]],
+    "split_p_mod_3_equals_1": [["-x_p/beta_p", "0"], ["0", "beta_p"]]
+  },
+  "coefficient_maps": "A separately retained ring-homomorphism input at each marked prime; repeated marks reuse that same map. No cross-prime embedding is inferred.",
+  "beta_p": "Actual crystalline units belong to the geometric inputs. The executable example uses universal Laurent unit variables, with no assigned p-adic digits.",
+  "quadratic_line": "q_target*a^2=q_source; the matrix is multiplied by the marked isometry coefficient a",
+  "tate_multiplier": "-x_p relative to the separately retained source and target volumes",
+  "O05": "Q_beta=[[0,1],[beta_5^-1,0]]; target cyclic pairing coefficient -beta_5",
+  "primitive_betti": "The written construction transports rooted primitive labels; this executable package does not evaluate complex periods or construct intrinsic endpoint Betti lattices.",
+  "implemented": ["ordinary coefficient incidence", "full free sources", "ordered occurrences and shifted intermediate points", "independent quadratic line volumes", "cup-defined singular comparison", "O05 adapter", "exact universal polynomial regressions"],
+  "external_geometric_inputs": ["the actual elliptic cohomology object", "crystalline and prismatic comparisons and Frobenius pullbacks", "fpqc geometric descent", "analytic periods and primitive cycles", "integral etale faithfulness"],
+  "not_implemented": ["a general prismatic cohomology engine", "semilinear graph realization", "effective geometric descent in Python", "bad-place extension at 2 and 3", "an unrestricted singular exchange isomorphism"],
+  "proof_status": "Computational extraction with exact tests; the parent project has conditional Lean algebra and a written geometric argument. Those proofs are not claimed to be reimplemented in this file.",
+  "upstream": {
+    "contract": "as01_geometry_contract/CONTRACT.json, contract v1",
+    "matrices": "PrimeCorrespondence/Coordinates.lean",
+    "marking": "as01_m5_lift/M5/Mark.lean",
+    "comparison": "as01_manuscript_v0_2, Lemma 5.1",
+    "P05": "p05_p06_tests/AS01_P05_HIGHER_NILPOTENT_TEST.md"
+  }
+}
